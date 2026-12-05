@@ -1,49 +1,56 @@
-<div align="center">
-  <img src="./assets/spore-logo.png" alt="Fern" width="130" />
-  <h1>Fern</h1>
-  <p><strong>Minimalism, privacy, and lightweight software ecosystem for any device.</strong><br>
-  <em>Минимализм, приватность и лёгкая экосистема софта для любых устройств.</em></p>
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Fern" width="96" />
+</p>
 
-  <p>
-    <a href="#english">English</a> •
-    <a href="#русский">Русский</a> •
-    <a href="#contact--связь">Contact / Связь</a>
-  </p>
-</div>
+<h1 align="center">Fern</h1>
 
----
+<p align="center">
+  Minimalist operating systems, native desktop architecture, and cross-device software.
+</p>
 
-<a name="english"></a>
-## 🇬🇧 About Fern
-
-**Fern** is an independent development studio focused on building fast, clean, and privacy-respecting software. Our core philosophy is **minimalism, intuitive UI, and high performance**—especially optimized to run smoothly even on low-end and older hardware.
-
-### 🚀 Core Ecosystem & Projects
-
-* **Spore OS** *(In early development)* — A lightweight, aesthetic desktop operating system built on top of Void Linux. Designed with a cohesive visual language, native utilities, and seamless workflow out of the box.
-* **FernConnect** *(In progress)* — A cross-device bridge that seamlessly links your smartphone and PC. Packed with practical everyday features, clean UI, and unique quality-of-life tools.
-* **Native Apps & Customization** — A growing suite of lightweight everyday apps (notes, app store, theme manager) crafted to work on modest hardware without bloat.
-* **Future Vision** — Expanding our custom OS architecture beyond desktops to mobile devices, laptops, and dedicated media players.
+<p align="center">
+  <a href="#ecosystem">Ecosystem</a> &middot;
+  <a href="#repositories">Repositories</a> &middot;
+  <a href="#contact">Contact</a> &middot;
+  <a href="README.ru.md">Русский</a>
+</p>
 
 ---
 
-<a name="русский"></a>
-## 🇷🇺 О компании Fern
+## About
 
-**Fern** — независимая студия разработки, создающая быстрый, лаконичный и приватный софт. Главный упор мы делаем на **минимализм, продуманный интерфейс и оптимизацию** — наши приложения создаются так, чтобы плавно работать даже на слабых устройствах без лишней нагрузки.
-
-### 🚀 Экосистема и проекты
-
-* **Spore OS** *(Начальный этап разработки)* — лёгкая и эстетичная операционная система для ПК на базе Void Linux. Единый дизайн-код, встроенные утилиты и удобство прямо из коробки.
-* **FernConnect** *(В разработке)* — экосистемное решение для быстрой привязки смартфона к ПК с удобным UI, синхронизацией и полезными фишками на каждый день.
-* **Фирменный софт и кастомизация** — набор лёгких нативных приложений (заметки, магазин программ, менеджер тем), оптимизированных под слабое железо.
-* **Планы на будущее** — развитие линейки собственных ОС и сборок не только для ПК и ноутбуков, но и для смартфонов и портативных плееров.
+**Fern** is an independent software engineering project focused on building fast, cohesive, and privacy-respecting systems. The core philosophy is strict minimalism paired with low resource overhead—designed to run smoothly on both modern machines and older hardware.
 
 ---
 
-<a name="contact--связь"></a>
-## 💬 Contact & Community / Связь
+<a id="ecosystem"></a>
 
+## Ecosystem
+
+* **SPORE OS** *(Active Development)* — A desktop operating system built on top of **Void Linux** (`xbps`, `runit`). Features a custom X11/GTK3 desktop layer (**Canopy** top bar, dynamic wallpaper-driven color engine, MRU window switcher, native settings center, custom aluminum-graphite icon suite, and a Qt/C++ terminal) engineered without bloat.
+* **FernConnect** *(Early Prototype / On Hold)* — A cross-device bridge for linking smartphones and desktops (pairing, notifications, notes, media sync). Currently exists as an early Windows/Android prototype pending architectural rewrite and Linux integration.
+* **Spore Store** *(Concept)* — Planned lightweight package and application manager supporting native SPORE packages alongside upstream repositories.
+
+---
+
+<a id="repositories"></a>
+
+## Repositories
+
+| Repository | Status | Description |
+| :--- | :--- | :--- |
+| `spore-desktop` | Active | Core desktop environment: Canopy top bar, `spore-theme`, `spore-settings`, `spore-notifyd`, and `spore-alttab`. |
+| `spore-icons` | Active | Custom SVG icon theme, folder templates, emblems, and X11 cursor sources. |
+| `spore-packages` | Planned | `xbps-src` build templates for native SPORE OS packages and system components. |
+| `spore-mklive` | Planned | Build profiles and scripts for generating bootable SPORE OS live ISO images. |
+| `fern-connect` | Prototype | Cross-device companion bridge and sync protocol. |
+| `spore-docs` | Active | Technical documentation, architecture notes, and developer guidelines. |
+
+---
+
+<a id="contact"></a>
+
+## Contact
+
+* **GitHub:** [https://github.com](https://github.com)
 * **Discord:** `rusl0n773`
-* **Telegram:** *Channel coming soon / Канал скоро появится*
-* **GitHub:** [://github.com](https://://github.com)
